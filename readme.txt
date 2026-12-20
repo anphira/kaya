@@ -44,9 +44,10 @@ From the Customizer a number of customization options exist. Please see https://
 
 == Changelog ==
 
-= 3.4.11 - Nov 13 2026 =
+= 3.4.11 - Dec 20 2026 =
 * Fix: update security filtering on kaya options.
 * Updated: minimum version to 7.0, just to stop worrying about supporting earlier versions of WP.
+* Updated: CSS for Imagify use of <picture> tag.
 
 = 3.4.10 - Nov 13 2026 =
 * Fix: update security filtering on kaya options.
